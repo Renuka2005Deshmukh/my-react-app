@@ -1,4 +1,4 @@
-import api from './api'; // Correct: Import the default export
+import apiClient from './apiClient'; // CORRECTED: Import the Axios instance
 
 /**
  * Logs a user in by sending their credentials to the backend.
@@ -7,8 +7,7 @@ import api from './api'; // Correct: Import the default export
  */
 export const loginUser = async (credentials) => {
   try {
-    // Correct: Use the pre-configured api instance
-    const response = await api.post('/api/users/login', credentials);
+    const response = await apiClient.post('/api/users/login', credentials);
     return response.data;
   } catch (error) {
     throw new Error(error.response?.data?.detail || 'Failed to login.');
@@ -22,8 +21,7 @@ export const loginUser = async (credentials) => {
  */
 export const signupUser = async (userData) => {
   try {
-    // Correct: Use the pre-configured api instance
-    const response = await api.post('/api/users/register', userData);
+    const response = await apiClient.post('/api/users/register', userData);
     return response.data;
   } catch (error) {
     throw new Error(error.response?.data?.detail || 'Failed to create account.');

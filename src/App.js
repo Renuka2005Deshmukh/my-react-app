@@ -6,9 +6,8 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
 // Import Page Components
-import HomePage from './pages/Home'; // Corrected import path
-import CropRecommendation from './pages/CropRecommendation';
-import FertilizerRecommendation from './pages/FertilizerRecommendation';
+import HomePage from './pages/Home';
+import RecommendationPage from './pages/RecommendationPage'; // IMPORT NEW PAGE
 import DiseaseDetection from './pages/DiseaseDetection';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
@@ -21,8 +20,8 @@ function App() {
         <main className="flex-grow-1">
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/crop-recommendation" element={<CropRecommendation />} />
-            <Route path="/fertilizer-recommendation" element={<FertilizerRecommendation />} />
+            {/* UPDATED ROUTE */}
+            <Route path="/recommendation" element={<RecommendationPage />} />
             <Route path="/disease-detection" element={<DiseaseDetection />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/signup" element={<SignupPage />} />

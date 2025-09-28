@@ -3,19 +3,13 @@ import { Link } from 'react-router-dom';
 import './Home.css'; // Keep this for the hero section background and card styles
 
 const HomePage = () => {
-  // Array of features to display in cards
+  // Array of features with updated "Farm Analysis" card
   const features = [
     {
-      title: 'Crop Recommendation',
-      description: 'Get intelligent recommendations for the best crops to plant based on soil and weather data.',
-      link: '/crop-recommendation',
-      icon: '🌾',
-    },
-    {
-      title: 'Fertilizer Suggestion',
-      description: 'Find the perfect fertilizer type and amount to maximize your yield and soil health.',
-      link: '/fertilizer-recommendation',
-      icon: '🌱',
+      title: 'Farm Analysis',
+      description: 'Get a complete crop and fertilizer plan based on your soil data and local weather.',
+      link: '/recommendation', // Updated link
+      icon: '📊',
     },
     {
       title: 'Disease Detection',
@@ -44,7 +38,6 @@ const HomePage = () => {
   ];
 
   return (
-    // Use a React Fragment <> to wrap the elements without adding an extra div
     <>
       {/* Hero Section */}
       <header className="hero-section text-white text-center d-flex flex-column justify-content-center align-items-center">
@@ -53,7 +46,8 @@ const HomePage = () => {
           <p className="lead col-lg-8 mx-auto">
             Your personal AI-powered farming assistant. We provide data-driven insights to help you cultivate a better harvest.
           </p>
-          <Link to="/crop-recommendation" className="btn btn-success btn-lg mt-3">
+          {/* Updated link for the Get Started button */}
+          <Link to="/recommendation" className="btn btn-success btn-lg mt-3">
             Get Started
           </Link>
         </div>
@@ -62,11 +56,10 @@ const HomePage = () => {
       {/* Features Section */}
       <div className="container my-5">
         
-        {/* ======================= ADDON START ======================= */}
+        {/* Your new alert message */}
         <div className="alert alert-warning text-center shadow-sm" role="alert">
           <strong>Please note:</strong> To use this website, you'll need a verified soil report from a trusted organization.
         </div>
-        {/* ======================== ADDON END ======================== */}
 
         <h2 className="text-center fw-bold mb-5 mt-5">Our Features</h2>
         <div className="row g-4">

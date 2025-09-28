@@ -1,16 +1,17 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router-dom';
+// DO NOT import the logo when it's in the public folder
 
 const Navbar = () => {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
       <div className="container">
         <Link className="navbar-brand fw-bold d-flex align-items-center" to="/">
-          <img 
-            src="/images/logo.png" // CORRECTED PATH
-            alt="KrushiVaani Logo" 
+          <img
+            src="/images/logo.png" // CORRECTED: Use the direct public path
+            alt="KrushiVaani Logo"
             height="40"
-            className="me-2"
+            className="me-3"
           />
           KrushiVaani
         </Link>
@@ -27,20 +28,14 @@ const Navbar = () => {
         </button>
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
-            {/* NavLink items remain the same */}
             <li className="nav-item">
               <NavLink className="nav-link" aria-current="page" to="/" end>
                 Home
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink className="nav-link" to="/crop-recommendation">
-                Crop
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink className="nav-link" to="/fertilizer-recommendation">
-                Fertilizer
+              <NavLink className="nav-link" to="/recommendation">
+                Recommendation
               </NavLink>
             </li>
             <li className="nav-item">
